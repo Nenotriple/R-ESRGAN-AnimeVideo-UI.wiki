@@ -5,10 +5,29 @@ It is important to note that R-ESRGAN always upscales by a factor of x4 and then
 
 The second row is a comparison against the above image. All images in the second row have been scaled down to their original size using my method. (After upscaling by the factor above) If you compare `x2_scaled` with `x1`, you can clearly see there are fewer jagged aliased lines. We can also see there's not much improvement using a factor greater x2, then scaling back down.
 
-|Source|x1|x2|x3|x4|
-|------|--|--|--|--|
-|![source](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/eecc45b8-a535-4582-a039-f363029750c7)|![x1](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/96e973c7-bcdf-41e3-ae6b-f2a51bfc7a04)|![x2](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/1c54a924-da67-4c20-9378-47acc1600718)|![x3](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/645d76bd-bb7f-4118-a2fc-31b2389a1c64)|![x4](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/ec8e7f78-bc4b-4355-92b7-659c19c384a5)
-|Scaled to original size||![x2_scaled](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/9471cd97-468b-4dc1-a817-5445efc085c5)|![x3_scaled](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/e235de7f-4931-4064-a58e-7047deec324b)|![x4_scaled](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/850bd1ee-1423-4ca7-880f-1bc81ce8dd77)
+<table>
+  <tr>
+    <th>Source</th>
+    <th>x1</th>
+    <th>x2</th>
+    <th>x3</th>
+    <th>x4</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/eecc45b8-a535-4582-a039-f363029750c7" target="_blank"><img src="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/eecc45b8-a535-4582-a039-f363029750c7" alt="source"></a></td>
+    <td><a href="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/96e973c7-bcdf-41e3-ae6b-f2a51bfc7a04" target="_blank"><img src="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/96e973c7-bcdf-41e3-ae6b-f2a51bfc7a04" alt="x1"></a></td>
+    <td><a href="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/1c54a924-da67-4c20-9378-47acc1600718" target="_blank"><img src="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/1c54a924-da67-4c20-9378-47acc1600718" alt="x2"></a></td>
+    <td><a href="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/645d76bd-bb7f-4118-a2fc-31b2389a1c64" target="_blank"><img src="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/645d76bd-bb7f-4118-a2fc-31b2389a1c64" alt="x3"></a></td>
+    <td><a href="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/ec8e7f78-bc4b-4355-92b7-659c19c384a5" target="_blank"><img src="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/ec8e7f78-bc4b-4355-92b7-659c19c384a5" alt="x4"></a></td>
+  </tr>
+  <tr>
+    <td>Scaled to original size</td>
+    <td></td>
+    <td><a href="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/9471cd97-468b-4dc1-a817-5445efc085c5" target="_blank"><img src="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/9471cd97-468b-4dc1-a817-5445efc085c5" alt="x2_scaled"></a></td>
+    <td><a href="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/e235de7f-4931-4064-a58e-7047deec324b" target="_blank"><img src="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/e235de7f-4931-4064-a58e-7047deec324b" alt="x3_scaled"></a></td>
+    <td><a href="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/850bd1ee-1423-4ca7-880f-1bc81ce8dd77" target="_blank"><img src="https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/850bd1ee-1423-4ca7-880f-1bc81ce8dd77" alt="x4_scaled"></a></td>
+  </tr>
+</table>
 
 *(Source and x1 are in fact the same size)*
 
