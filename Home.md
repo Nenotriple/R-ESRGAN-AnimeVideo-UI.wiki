@@ -30,12 +30,17 @@ The second row is a comparison against the above image. All images in the second
 </table>
 
 ### Animated Comparisons
+(200% normal size)
 
 Here is an animated comparison of `x1` and `x2_scaled`.
+
+x1 produces jagged aliased lines, I don't recommend it.
 
 ![x1-x2_Comparison](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/55e5fd3e-14cc-4f42-af3a-c4d9afacd8e2)
 
 Here is an animated comparison of `source` and `x2_scaled`.
+
+If you look at the line just above the keypad, you can see the line reconstruction at work.
 
 ![Source-x2_scaled_Comparison](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/80a1f7a7-bb5f-4144-b21a-aaa7cad21df0)
 
