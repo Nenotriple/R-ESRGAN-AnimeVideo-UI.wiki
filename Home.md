@@ -29,8 +29,6 @@ The second row is a comparison against the above image. All images in the second
   </tr>
 </table>
 
-*(Source and x1 are in fact the same size)*
-
 ### Animated Comparisons
 
 Here is an animated comparison of `x1` and `x2_scaled`.
