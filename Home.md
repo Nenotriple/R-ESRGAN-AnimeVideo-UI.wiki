@@ -44,7 +44,13 @@ If you look at the line just above the keypad, you can see the line reconstructi
 
 ![Source-x2_scaled_Comparison](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/80a1f7a7-bb5f-4144-b21a-aaa7cad21df0)
 
-# Video *[(Source)](https://github.com/xinntao/Real-ESRGAN/blob/master/docs/anime_video_model.md)*
+# Video 
+
+<https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/d9cb8a41-8d15-4305-b7fe-c3eb777f7c9e>
+
+<https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/assets/70049990/8ad8145c-2694-4607-91d0-9fd30bdc78ce>
+
+*[Source for below comparisons.👇](https://github.com/xinntao/Real-ESRGAN/blob/master/docs/anime_video_model.md)*
 
 <https://user-images.githubusercontent.com/17445847/145706977-98bc64a4-af27-481c-8abe-c475e15db7ff.MP4>
 
