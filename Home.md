@@ -3,7 +3,7 @@ Here we can see various still frames compared with their source and other scalin
 
 It is important to note that R-ESRGAN always upscales by a factor of x4 and then scales the result down to match the desired factor.
 
-The second row is a comparison against the above image. All images in the second row have been scaled down to their original size using my method. (After upscaling by the factor above) If you compare `x2_scaled` with `x1`, you can clearly see there are fewer jagged aliased lines. We can also see there's not much improvement using a factor greater x2, then scaling back down.
+The second row is a comparison against the above image. All images in the second row have been scaled down to their original size using my method. (After upscaling by the factor above) If you compare `x1` with `x2_scaled`, you can clearly see there are fewer jagged aliased lines. We can also see there's not much improvement using a factor greater x2, then scaling back down.
 
 <table>
   <tr>
