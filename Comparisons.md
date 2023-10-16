@@ -29,6 +29,8 @@ The second row is a comparison against the above image. All images in the second
   </tr>
 </table>
 
+*(Click to open full-size image in a new tab)*
+
 ### Animated Comparisons
 (200% normal size)
 
