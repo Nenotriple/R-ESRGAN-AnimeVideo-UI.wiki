@@ -14,7 +14,7 @@ _The benchmark video is 35 seconds long, 1052 frames, and simply resized to 480,
 
 <br>
 
-If you have a different GPU and you'd like to add your own benchmark you can open an issue with your benchmark results.
+If you'd like to add your own benchmark you can open an issue with your benchmark results.
 
 There's no need to supply the video file, just record the video dimensions, length, total frames, time taken, and system info.
 
