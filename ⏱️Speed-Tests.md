@@ -11,21 +11,3 @@
 
 
 _Note: All videos are 1052 frames and 35 seconds long. The test was performed on an RTX 3060Ti GPU and an Intel i5-9400F CPU._
-
-***
-
-<br>
-
-- Submit your benchmark results **[here.✨](https://github.com/Nenotriple/R-ESRGAN-AnimeVideo-UI/issues/4)**
-- Here is the link to download the short 35-second benchmark videos:
-  - https://pixeldrain.com/l/9HRuvNLz
-- You may use other videos as a benchmark if you want.
-  - Along with the details above, please provide the video dimensions and total video frames.
-
-<br>
-
-<br>
-
-More coming soon...
-
-
