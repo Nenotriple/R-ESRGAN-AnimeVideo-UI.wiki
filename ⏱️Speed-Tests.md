@@ -11,3 +11,5 @@
 
 
 _Note: All videos are 1052 frames and 35 seconds long. The test was performed on an RTX 3060Ti GPU and an Intel i5-9400F CPU._
+
+ 🎥 Benchmark videos: https://pixeldrain.com/l/9HRuvNLz#
